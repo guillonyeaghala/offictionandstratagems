@@ -81,12 +81,12 @@ analytics:
 # Site Author
 author:
   name             : "ObsidianRook"
-  avatar           : "Professional_Profile_Picture.PNG"
-  bio              : "Epidemiologist | Data Analyst & Bioinformatics Analyst | Chronic Disease Research & Microbiome Research"
-  location         : "Minneapolis, MN"
+  avatar           : "Ebony_and_Ivory_Avatar.png"
+  bio              :  
+  location         : 
   employer         :
-  pubmed           : "https://pubmed.ncbi.nlm.nih.gov/?term=guillaume+onyeaghala"
-  googlescholar    : "https://scholar.google.com/citations?user=E2xZTA0AAAAJ&hl=en"
+  pubmed           :  
+  googlescholar    :  
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -96,14 +96,14 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "guillonyeaghala"
+  github           :  
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "guillaumeonyeaghala"
-  orcid            : "https://orcid.org/0000-0001-8090-5640"
+  linkedin         :  
+  orcid            :  
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
